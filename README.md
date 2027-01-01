@@ -1,3 +1,5 @@
+<div align="center"><img src="assets/krishna-tech-solutions-logo.jpg" alt="Krishna Tech Solutions logo" width="180"></div>
+
 # Vishwajeet Gaikwad
 
 **Founder & CEO · Krishna Tech Solutions**  
