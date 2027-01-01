@@ -19,6 +19,10 @@ I lead the development of practical digital products for businesses and institut
 Business website covering our services, project enquiry flow, and contact options.  
 [Visit the live website](https://www.krishnatechsolutions.business/)
 
+### Atharva Computer Academy website
+Website project for Atharva Computer Academy.  
+[Visit the live website](https://atharvacomputeracademy.in/)
+
 ### EduSmart AI — Windows
 School and college administration software.  
 [View the public Windows releases](https://github.com/gaikwadvishwajeet329-debug/EduSmartAI-Releases)
