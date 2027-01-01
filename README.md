@@ -1,46 +1,68 @@
-<div align="center"><img src="assets/krishna-tech-solutions-logo.jpg" alt="Krishna Tech Solutions logo" width="180"></div>
+<div align="center">
+  <img src="assets/krishna-tech-solutions-logo.jpg" alt="Krishna Tech Solutions logo" width="150" />
+  <h1>Vishwajeet Gaikwad</h1>
+  <p><strong>Founder &amp; CEO · Software Developer</strong><br />Krishna Tech Solutions · Satara, Maharashtra, India</p>
+  <p>Building practical web, mobile, and AI-enabled software for businesses and institutions.</p>
+  <p>
+    <a href="https://www.krishnatechsolutions.business/">Business Website</a> ·
+    <a href="https://www.linkedin.com/in/vishwajeet-gaikwad-833710451/">LinkedIn</a> ·
+    <a href="mailto:krishnatechsolutions08@gmail.com">Email</a>
+  </p>
+</div>
 
-# Vishwajeet Gaikwad
+## About
 
-**Founder & CEO · Krishna Tech Solutions**  
-Satara, Maharashtra, India
+I lead Krishna Tech Solutions, where I work on digital products that help organizations put their ideas and workflows online. My interests include web development, Flutter applications, custom software, and practical AI integrations.
 
-I lead the development of practical digital products for businesses and institutions, including websites, Flutter apps, custom software, and AI enabled workflows.
+## Tech Stack
 
-## Explore
+<p>
+  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter" />
+  <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart" />
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=222222" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=222222" alt="Firebase" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+</p>
 
-- 🌐 [Krishna Tech Solutions — business website](https://www.krishnatechsolutions.business/)
-- 💼 [LinkedIn](https://www.linkedin.com/in/vishwajeet-gaikwad-833710451/)
-- 📧 [Business email](mailto:krishnatechsolutions08@gmail.com)
+## Selected Projects
 
-## Featured work
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Krishna Tech Solutions</h3>
+      <p>Company website for exploring services and getting in touch.</p>
+      <a href="https://www.krishnatechsolutions.business/">View website →</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Atharva Computer Academy</h3>
+      <p>Website project for Atharva Computer Academy.</p>
+      <a href="https://atharvacomputeracademy.in/">View website →</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>EduSmart AI — Windows</h3>
+      <p>School and college administration software.</p>
+      <a href="https://github.com/gaikwadvishwajeet329-debug/EduSmartAI-Releases">View releases →</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>EduSmart AI — Flutter app</h3>
+      <p>Mobile app project built with Flutter and Dart.</p>
+    </td>
+  </tr>
+</table>
 
-### Krishna Tech Solutions website
-Business website covering our services, project enquiry flow, and contact options.  
-[Visit the live website](https://www.krishnatechsolutions.business/)
+## What I Build
 
-### Atharva Computer Academy website
-Website project for Atharva Computer Academy.  
-[Visit the live website](https://atharvacomputeracademy.in/)
-
-### EduSmart AI — Windows
-School and college administration software.  
-[View the public Windows releases](https://github.com/gaikwadvishwajeet329-debug/EduSmartAI-Releases)
-
-### EduSmart AI — Flutter mobile app
-Mobile app project built with Flutter and Dart. Its source repository is private at the moment.
-
-## Focus areas
-
-- Website and web application development
-- Flutter mobile application development
+- Websites and web applications
+- Flutter mobile applications
 - Custom software and business automation
-- AI integrations and practical digital tools
+- AI-enabled digital solutions
 
-## Technologies
+## Let’s Connect
 
-Flutter · Dart · Python · React.js · JavaScript · Firebase · MySQL
+Have a website, mobile app, or software idea? [Get in touch](mailto:krishnatechsolutions08@gmail.com) or visit [Krishna Tech Solutions](https://www.krishnatechsolutions.business/).
 
----
-
-*Building Digital Solutions. Empowering Businesses.*
+<p align="center"><em>Building Digital Solutions. Empowering Businesses.</em></p>
