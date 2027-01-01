@@ -1,22 +1,40 @@
-# Hi, I'm Vishwajeet Gaikwad 👋
+# Vishwajeet Gaikwad
 
-**Founder & CEO at Krishna Tech Solutions** · Satara, Maharashtra, India
+**Founder & CEO · Krishna Tech Solutions**  
+Satara, Maharashtra, India
 
-I build practical digital solutions that help businesses, startups, and institutions turn ideas into useful software.
+I lead the development of practical digital products for businesses and institutions, including websites, Flutter apps, custom software, and AI enabled workflows.
 
-### What I work on
+## Explore
+
+- 🌐 [Krishna Tech Solutions — business website](https://www.krishnatechsolutions.business/)
+- 💼 [LinkedIn](https://www.linkedin.com/in/vishwajeet-gaikwad-833710451/)
+- 📧 [Business email](mailto:krishnatechsolutions08@gmail.com)
+
+## Featured work
+
+### Krishna Tech Solutions website
+Business website covering our services, project enquiry flow, and contact options.  
+[Visit the live website](https://www.krishnatechsolutions.business/)
+
+### EduSmart AI — Windows
+School and college administration software.  
+[View the public Windows releases](https://github.com/gaikwadvishwajeet329-debug/EduSmartAI-Releases)
+
+### EduSmart AI — Flutter mobile app
+Mobile app project built with Flutter and Dart. Its source repository is private at the moment.
+
+## Focus areas
+
 - Website and web application development
-- Flutter mobile applications
-- Custom software development
-- AI solutions and business automation
+- Flutter mobile application development
+- Custom software and business automation
+- AI integrations and practical digital tools
 
-### Technologies
+## Technologies
+
 Flutter · Dart · Python · React.js · JavaScript · Firebase · MySQL
 
-### Public project
-- [EduSmartAI Releases](https://github.com/gaikwadvishwajeet329-debug/EduSmartAI-Releases) — Official Windows releases for EduSmart AI
-
-### Connect
-[LinkedIn](https://www.linkedin.com/in/vishwajeet-gaikwad-833710451/)
+---
 
 *Building Digital Solutions. Empowering Businesses.*
